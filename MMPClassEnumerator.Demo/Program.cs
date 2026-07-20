@@ -53,24 +53,27 @@ public interface IAbility
 
 public abstract class SpellBase
 {
-    public required string Name { get; init; }
+    public abstract string Name { get; }
     public abstract string Effect();
 }
 
 public class Fireball : SpellBase, IAbility
 {
+    public override string Name => nameof(Fireball);
     public string Cast() => "Fireball! A blazing inferno engulfs the target!";
     public override string Effect() => "Deals 50 fire damage";
 }
 
 public class Heal : SpellBase, IAbility
 {
+    public override string Name => nameof(Heal);
     public string Cast() => "Heal! Warm light restores your wounds!";
     public override string Effect() => "Restores 30 HP";
 }
 
 public class Teleport : SpellBase, IAbility
 {
+    public override string Name => nameof(Teleport);
     public string Cast() => "Teleport! You vanish and reappear elsewhere!";
     public override string Effect() => "Moves caster to target location";
 }
