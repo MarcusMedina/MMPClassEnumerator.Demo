@@ -1,6 +1,9 @@
 using MarcusMedinaPro.ClassEnumerator;
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
+Console.WriteLine("MarcusMedina.Reflection.ClassEnumerator: find classes by interface or base class.");
+Console.WriteLine("This demo finds classes that implement an interface or inherit from a base class, and creates instances of them.");
+Console.WriteLine();
 Divider("ClassEnumerator Demo – Find classes by interface or inheritance");
 
 // Demo 1: Find classes implementing an interface
